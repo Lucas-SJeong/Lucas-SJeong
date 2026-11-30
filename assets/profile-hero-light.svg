@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 156" width="880" height="156" role="img" aria-label="Lucas Jeong — Physical AI, On-Device AI, Reinforcement Learning, Robotics">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 156" width="880" height="156" role="img" aria-label="Lucas Jeong — Reinforcement Learning, Physical AI, On-Device AI, Robotics">
   <defs>
     <clipPath id="clipLight">
       <rect x="0.5" y="0.5" width="879" height="155" rx="10"/>
@@ -21,7 +21,7 @@
         Lucas Jeong
       </text>
       <text x="0" y="108" class="sans" font-size="16" font-weight="400" fill="#424A53">
-        Physical AI  ·  On-Device AI  ·  RL  ·  Robotics
+        Reinforcement Learning  ·  Physical AI  ·  On-Device AI  ·  Robotics
       </text>
     </g>
 
@@ -34,7 +34,7 @@
 
       <rect x="634" y="24" width="218" height="30" rx="6" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1"/>
       <circle cx="652" cy="39" r="3" fill="#0969DA"/>
-      <text x="666" y="43.5" class="sans" font-size="13" font-weight="600" fill="#1F2328">AI Models &amp; RL</text>
+      <text x="666" y="43.5" class="sans" font-size="13" font-weight="600" fill="#1F2328">RL &amp; Deep Learning</text>
 
       <rect x="634" y="63" width="218" height="30" rx="6" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1"/>
       <circle cx="652" cy="78" r="3" fill="#0969DA" fill-opacity="0.75"/>
