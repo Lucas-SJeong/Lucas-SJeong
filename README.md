@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-hero-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/profile-hero-light.svg" />
-  <img alt="Lucas Jeong — Reinforcement Learning, Physical AI, On-Device AI, Robotics" src="./assets/profile-hero-dark.svg" width="880" height="156" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-rl-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-rl-light.svg" />
+  <img alt="Lucas Jeong — Reinforcement Learning, Physical AI, On-Device AI, Robotics" src="./assets/hero-rl-dark.svg" width="880" height="180" />
 </picture>
 
 <br />
@@ -10,24 +10,39 @@
 
 ## Projects
 
-#### [rl-dqn-crypto-trading](https://github.com/Lucas-SJeong/rl-dqn-crypto-trading) — *Reinforcement Learning · Deep Q-Network*
-Implemented an n-step TD Deep Q-Network (n = 3) with a target network, experience replay, inventory-conditioned action masking, and Softmax confidence gating for cryptocurrency asset trading (LRC/USDT → BTC/USDT), paired with a hyperparameter ablation study across learning rate, replay batch size, ε-decay, and decision threshold.
-- **RL Methods:** n-Step TD Q-Learning · Target Network · Experience Replay · Masked ε-Greedy · Softmax Gating
-- **Stack:** Python · TensorFlow / Keras · NumPy · Pandas · Scikit-learn · TA-Lib · CCXT
-
-#### [edge-ai-smart-factory](https://github.com/Lucas-SJeong/edge-ai-smart-factory) — *Physical AI & Edge Computer Vision*
-End-to-end smart factory vision quality inspection and automated sorting pipeline combining real-time YOLOv8 edge inference with a non-blocking C TCP broker, central FSM safety controller, FastAPI Web SCADA dashboard, and dual MCU actuator/HMI nodes.
-- **AI & Stack:** YOLOv8 · OpenCV · Python · C · FastAPI · STM32 HAL · TCP/IP · Bluetooth RFCOMM · SQL
-- **Boards:** NVIDIA Jetson Nano · Raspberry Pi 4 · Dual STM32F411RE Nucleo · ESP-01 · HC-06
-
-#### [dl-cnn-lstm-attention-stock](https://github.com/Lucas-SJeong/dl-cnn-lstm-attention-stock) — *Deep Learning · Time Series*
-Real-time NASDAQ Top 10 prediction dashboard powered by a hybrid Conv1D → LSTM → Multi-Head Self-Attention network trained on 60-day rolling windows of 82 technical indicators with live Yahoo Finance streaming.
-- **Stack:** Python · TensorFlow / Keras · Conv1D · LSTM · Multi-Head Attention · Scikit-learn · Jupyter Notebook
-
-#### [stm32-smart-parking-system](https://github.com/Lucas-SJeong/stm32-smart-parking-system) — *Embedded Systems & Multi-MCU*
-Modular 3-board STM32 parking management system featuring dual-barrier safety interlocks, optimal slot guidance, and an I2S/PWM voice intercom. Implemented HC-SR04 ultrasonic zone sensing and sequential polling to eliminate sensor crosstalk.
-- **Boards:** 3× STM32F411RE Nucleo · HC-SR04 · SSD1306 OLED / I2C LCD · INMP441 · SG90 Servo
-- **Stack:** C · CMake · STM32 HAL · UART (921.6 kbps) · DMA · I2C · I2S · ADC · PWM
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/Lucas-SJeong/rl-dqn-crypto-trading">rl-dqn-crypto-trading</a></b><br />
+      <sub><i>Reinforcement Learning · Deep Q-Network</i></sub><br /><br />
+      n-step TD Deep Q-Network (n = 3) with target network sync, experience replay, inventory-masked ε-greedy exploration, and Softmax confidence gating (LRC/USDT → BTC/USDT), plus a 4-axis hyperparameter ablation study.<br /><br />
+      <b>RL Methods:</b> n-Step TD · Target Network · Replay Buffer · Softmax Gating<br />
+      <b>Stack:</b> Python · TensorFlow / Keras · Scikit-learn · TA-Lib · CCXT
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/Lucas-SJeong/edge-ai-smart-factory">edge-ai-smart-factory</a></b><br />
+      <sub><i>Physical AI &amp; Edge Computer Vision</i></sub><br /><br />
+      End-to-end smart factory vision inspection and automated sorting pipeline combining real-time YOLOv8 edge inference with a non-blocking C TCP broker, central FSM safety controller, FastAPI SCADA, and dual MCU nodes.<br /><br />
+      <b>AI &amp; Stack:</b> YOLOv8 · OpenCV · Python · C · FastAPI · STM32 HAL · TCP/IP<br />
+      <b>Boards:</b> Jetson Nano · Raspberry Pi 4 · Dual STM32F411RE · ESP-01 · HC-06
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/Lucas-SJeong/dl-cnn-lstm-attention-stock">dl-cnn-lstm-attention-stock</a></b><br />
+      <sub><i>Deep Learning · Time Series</i></sub><br /><br />
+      Real-time NASDAQ Top 10 prediction dashboard powered by a hybrid Conv1D → LSTM → Multi-Head Self-Attention network trained on 60-day rolling windows of 82 technical indicators with live Yahoo Finance streaming.<br /><br />
+      <b>Stack:</b> Python · TensorFlow / Keras · Conv1D · LSTM · Multi-Head Attention · Scikit-learn · Jupyter
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/Lucas-SJeong/stm32-smart-parking-system">stm32-smart-parking-system</a></b><br />
+      <sub><i>Embedded Systems &amp; Multi-MCU</i></sub><br /><br />
+      Modular 3-board STM32 parking management system with dual-barrier safety interlocks, optimal slot guidance, and I2S/PWM voice intercom; implemented HC-SR04 ultrasonic zone sensing with crosstalk-free sequential polling.<br /><br />
+      <b>Boards:</b> 3× STM32F411RE Nucleo · HC-SR04 · SSD1306 / I2C LCD · INMP441 · SG90<br />
+      <b>Stack:</b> C · CMake · STM32 HAL · UART (921.6 kbps) · DMA · I2C · I2S · ADC · PWM
+    </td>
+  </tr>
+</table>
 
 ## Study Notes & Practice
 
