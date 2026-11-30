@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-rl-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-rl-light.svg" />
-  <img alt="Lucas Jeong — Reinforcement Learning, Physical AI, On-Device AI, Robotics" src="./assets/hero-rl-dark.svg" width="880" height="180" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-final-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-final-light.svg" />
+  <img alt="Lucas Jeong — Reinforcement Learning, Physical AI, On-Device AI, Robotics" src="./assets/hero-final-dark.svg" width="880" height="180" />
 </picture>
 
 <br />
