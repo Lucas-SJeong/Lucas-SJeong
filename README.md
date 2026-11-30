@@ -11,7 +11,7 @@
 ## Projects
 
 #### [rl-dqn-crypto-trading](https://github.com/Lucas-SJeong/rl-dqn-crypto-trading) — *Reinforcement Learning · Deep Q-Network*
-Implemented an n-step TD Deep Q-Network (`n = 3`) with a target network, experience replay, inventory-conditioned action masking, and Softmax confidence gating for cryptocurrency asset trading (`LRC/USDT` → `BTC/USDT`), paired with a hyperparameter ablation study across learning rate, replay batch size, ε-decay, and decision threshold.
+Implemented an n-step TD Deep Q-Network (n = 3) with a target network, experience replay, inventory-conditioned action masking, and Softmax confidence gating for cryptocurrency asset trading (LRC/USDT → BTC/USDT), paired with a hyperparameter ablation study across learning rate, replay batch size, ε-decay, and decision threshold.
 - **RL Methods:** n-Step TD Q-Learning · Target Network · Experience Replay · Masked ε-Greedy · Softmax Gating
 - **Stack:** Python · TensorFlow / Keras · NumPy · Pandas · Scikit-learn · TA-Lib · CCXT
 
