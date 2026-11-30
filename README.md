@@ -39,7 +39,7 @@ Year 3 Computer Engineering undergraduate at **HKU** *(on leave of absence)*. I 
       <b><a href="https://github.com/Lucas-SJeong/stm32-smart-parking-system">stm32-smart-parking-system</a></b><br />
       <sub><i>Embedded Systems &amp; Multi-MCU</i></sub><br /><br />
       3-board STM32 smart parking system with dual-barrier safety interlocks, optimal slot guidance, and I2S/PWM voice intercom; built crosstalk-free HC-SR04 zone sensing.<br /><br />
-      <sub><b>Boards:</b> 3× STM32F411RE Nucleo · HC-SR04 · SSD1306 / LCD · INMP441 · SG90</sub><br />
+      <sub><b>Boards:</b> 3× STM32F411RE · HC-SR04 · SSD1306 / LCD · INMP441 · SG90</sub><br />
       <sub><b>Stack:</b> C · CMake · STM32 HAL · UART (921.6 kbps) · DMA · I2C · I2S · PWM</sub>
     </td>
   </tr>
@@ -47,9 +47,9 @@ Year 3 Computer Engineering undergraduate at **HKU** *(on leave of absence)*. I 
 
 ## Study Notes & Practice
 
-- **[study-on-device-ai](https://github.com/Lucas-SJeong/study-on-device-ai)** — On-device inference optimization, quantization, and edge benchmarking roadmap · <sub>Jetson Orin Nano · Raspberry Pi 4 · Python · C++</sub>
-- **[study-ml-dl-notes](https://github.com/Lucas-SJeong/study-ml-dl-notes)** — Chapter-by-chapter *Dive into Deep Learning (D2L)* notes and runnable notebooks · <sub>Python · Jupyter Notebook · TensorFlow</sub>
-- **[study-leetcode-algorithms](https://github.com/Lucas-SJeong/study-leetcode-algorithms)** — Topic-indexed LeetCode algorithm and data structure solutions · <sub>Python · C++</sub>
+- **[study-on-device-ai](https://github.com/Lucas-SJeong/study-on-device-ai)** — Edge inference optimization, quantization & benchmarking · <sub>Jetson Orin Nano · RPi 4 · Python · C++</sub>
+- **[study-ml-dl-notes](https://github.com/Lucas-SJeong/study-ml-dl-notes)** — *Dive into Deep Learning (D2L)* chapter notes & notebooks · <sub>Python · Jupyter · TensorFlow</sub>
+- **[study-leetcode-algorithms](https://github.com/Lucas-SJeong/study-leetcode-algorithms)** — Topic-indexed LeetCode algorithm & data structure solutions · <sub>Python · C++</sub>
 
 ## Technical Stack
 
