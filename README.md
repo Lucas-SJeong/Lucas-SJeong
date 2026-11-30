@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-  <img alt="Lucas Jeong — Physical AI, On-Device AI, RL, Robotics" src="./assets/banner-dark.svg" width="880" height="156" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+  <img alt="Lucas Jeong — Physical AI, On-Device AI, RL, Robotics" src="./assets/hero-dark.svg" width="880" height="156" />
 </picture>
 
 <br />
@@ -10,17 +10,17 @@
 
 ## Projects
 
-#### [edge-ai-smart-factory](https://github.com/Lucas-SJeong/edge-ai-smart-factory) · <sub>Edge AI & Embedded IoT</sub>
+#### [edge-ai-smart-factory](https://github.com/Lucas-SJeong/edge-ai-smart-factory) — *Edge AI & Embedded IoT*
 End-to-end smart factory vision quality inspection and automated sorting pipeline connecting distributed MCU and SBC nodes through a non-blocking C TCP broker, central FSM safety controller, and FastAPI Web SCADA dashboard.
 - **Boards:** NVIDIA Jetson Nano · Raspberry Pi 4 · Dual STM32F411RE Nucleo · ESP-01 · HC-06
 - **Stack:** C · Python · YOLOv8 · OpenCV · FastAPI · STM32 HAL · TCP/IP · Bluetooth RFCOMM · SQL
 
-#### [stm32-smart-parking-system](https://github.com/Lucas-SJeong/stm32-smart-parking-system) · <sub>Embedded Systems · Multi-MCU</sub>
+#### [stm32-smart-parking-system](https://github.com/Lucas-SJeong/stm32-smart-parking-system) — *Embedded Systems & Multi-MCU*
 Modular 3-board STM32 parking management system featuring dual-barrier safety interlocks, optimal slot guidance, and an I2S/PWM voice intercom. Implemented HC-SR04 ultrasonic zone sensing and sequential polling to eliminate sensor crosstalk.
 - **Boards:** 3× STM32F411RE Nucleo · HC-SR04 · SSD1306 OLED / I2C LCD · INMP441 · SG90 Servo
 - **Stack:** C · CMake · STM32 HAL · UART (921.6 kbps) · DMA · I2C · I2S · ADC · PWM
 
-#### [dl-cnn-lstm-attention-stock](https://github.com/Lucas-SJeong/dl-cnn-lstm-attention-stock) · <sub>Deep Learning · Time Series</sub>
+#### [dl-cnn-lstm-attention-stock](https://github.com/Lucas-SJeong/dl-cnn-lstm-attention-stock) — *Deep Learning & Time Series*
 Real-time NASDAQ Top 10 prediction dashboard powered by a hybrid Conv1D → LSTM → Multi-Head Self-Attention network trained on 60-day rolling windows of 82 technical indicators with live Yahoo Finance streaming.
 - **Stack:** Python · Jupyter Notebook · TensorFlow / Keras · Conv1D · LSTM · Multi-Head Attention · Scikit-learn
 
