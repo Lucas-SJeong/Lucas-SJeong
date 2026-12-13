@@ -47,7 +47,7 @@ Year 3 Computer Engineering undergraduate at **HKU** *(on leave of absence)*. I 
 
 ## Study Notes & Practice
 
-- **[study-on-device-ai](https://github.com/Lucas-SJeong/study-on-device-ai)** — Edge inference optimization, quantization & benchmarking · <sub>Jetson Orin Nano · RPi 4 · Python · C++</sub>
+- **[study-deep-rl](https://github.com/Lucas-SJeong/study-deep-rl)** — UC Berkeley CS 285 Deep Reinforcement Learning notes & practice · <sub>PyTorch · Python · Gymnasium</sub>
 - **[study-ml-dl-notes](https://github.com/Lucas-SJeong/study-ml-dl-notes)** — *Dive into Deep Learning (D2L)* chapter notes & notebooks · <sub>Python · Jupyter · TensorFlow</sub>
 - **[study-leetcode-algorithms](https://github.com/Lucas-SJeong/study-leetcode-algorithms)** — Topic-indexed LeetCode algorithm & data structure solutions · <sub>Python · C++</sub>
 
