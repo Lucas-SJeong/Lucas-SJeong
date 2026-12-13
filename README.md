@@ -34,30 +34,11 @@ Modular **n-step Temporal-Difference DQN (n = 3)** trained on historical LRC/USD
 
 <br />
 
-### [Edge AI Smart Factory Vision & Multi-MCU Control](https://github.com/Lucas-SJeong/edge-ai-smart-factory)
-> <samp>Physical AI · Edge Computer Vision · Embedded Control</samp>
+#### Other Projects
 
-End-to-end automated vision inspection and sorting pipeline uniting real-time **YOLOv8 edge inference**, a multi-threaded **C TCP broker**, **FSM safety control**, and a FastAPI SCADA dashboard across heterogeneous edge and MCU nodes.
-
-<sub><b>Stack:</b> YOLOv8 · OpenCV · Python · C · FastAPI · STM32 HAL · TCP/IP<br /><b>Hardware:</b> Jetson Nano · Raspberry Pi 4 · Dual STM32F411RE · ESP-01 · HC-06</sub>
-
-<br />
-
-### [Hybrid Conv1D–LSTM–Attention Market Forecaster](https://github.com/Lucas-SJeong/dl-cnn-lstm-attention-stock)
-> <samp>Deep Learning · Sequence Modeling · Time Series</samp>
-
-Real-time NASDAQ Top-10 forecasting dashboard powered by a hybrid **Conv1D → LSTM → Multi-Head Self-Attention** architecture with LayerNorm, trained on **82 engineered technical indicators**.
-
-<sub><b>Stack:</b> Python · TensorFlow / Keras · Scikit-learn · Jupyter Notebook</sub>
-
-<br />
-
-### [Multi-STM32 Real-Time Smart Parking System](https://github.com/Lucas-SJeong/stm32-smart-parking-system)
-> <samp>Embedded Systems · Bare-Metal Firmware · Multi-MCU</samp>
-
-Distributed **3-board STM32F411RE** firmware implementing dual-barrier safety interlocks, optimal slot guidance, **I2S/PWM voice intercom**, and crosstalk-free HC-SR04 ultrasonic zone sensing over **921.6 kbps UART + DMA**.
-
-<sub><b>Stack:</b> C · CMake · STM32 HAL · UART · DMA · I2C · I2S · PWM<br /><b>Hardware:</b> 3× STM32F411RE · HC-SR04 · SSD1306 / LCD · INMP441 · SG90</sub>
+- **[edge-ai-smart-factory](https://github.com/Lucas-SJeong/edge-ai-smart-factory)** · Physical AI & Edge CV · <sub>YOLOv8 · C · Jetson Nano · Raspberry Pi 4 · STM32</sub>
+- **[dl-cnn-lstm-attention-stock](https://github.com/Lucas-SJeong/dl-cnn-lstm-attention-stock)** · Deep Learning Time Series · <sub>Conv1D · LSTM · Attention · TensorFlow</sub>
+- **[stm32-smart-parking-system](https://github.com/Lucas-SJeong/stm32-smart-parking-system)** · Embedded Multi-MCU · <sub>3× STM32F411RE · C · STM32 HAL · UART · DMA</sub>
 
 <br />
 
