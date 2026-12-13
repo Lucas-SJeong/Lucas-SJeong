@@ -39,6 +39,7 @@ Modular **n-step Temporal-Difference DQN (n = 3)** trained on historical LRC/USD
 - **[edge-ai-smart-factory](https://github.com/Lucas-SJeong/edge-ai-smart-factory)** · Physical AI & Edge CV · <sub>YOLOv8 · C · Jetson Nano · Raspberry Pi 4 · STM32</sub>
 - **[dl-cnn-lstm-attention-stock](https://github.com/Lucas-SJeong/dl-cnn-lstm-attention-stock)** · Deep Learning Time Series · <sub>Conv1D · LSTM · Attention · TensorFlow</sub>
 - **[stm32-smart-parking-system](https://github.com/Lucas-SJeong/stm32-smart-parking-system)** · Embedded Multi-MCU · <sub>3× STM32F411RE · C · STM32 HAL · UART · DMA</sub>
+- **[fullstack-onoff-platform](https://github.com/Lucas-SJeong/fullstack-onoff-platform)** · Full-Stack Social & Career App · <sub>React · TypeScript · Node.js · WebSocket · PostgreSQL · Capacitor</sub>
 
 <br />
 
