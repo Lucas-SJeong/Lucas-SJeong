@@ -54,9 +54,9 @@ Year 3 Computer Engineering undergraduate at **HKU** *(on leave of absence)*. I 
 ## Technical Stack
 
 - **Languages:** Python · C · C++ *(Intermediate)* · Bash / Shell
-- **RL & AI Methods:** World Models (STORM, TD-MPC2) · Model-Free RL (DQN, n-Step TD, PPO) · Imitation Learning · Computer Vision
+- **RL & AI Methods:** World Models (STORM, TD-MPC2) · Deep RL (PPO, DQN, n-Step TD) · Imitation Learning
 - **ML Frameworks & Inference:** PyTorch · TensorFlow / Keras · ONNX / TensorRT · Gymnasium · OpenCV · YOLO
-- **Robotics & Embedded Linux:** ROS 2 Jazzy · Gazebo Harmonic · Ubuntu Linux · Linux BSP · Linux Device Drivers · CMake / Make
+- **Robotics & Linux:** ROS 2 Jazzy · Gazebo Harmonic · Ubuntu Linux · Linux BSP · Device Drivers · CMake / Make
 - **Hardware Platforms:** NVIDIA Jetson Orin Nano · Raspberry Pi 4 · STM32 Nucleo · ESP32 · Arduino UNO
 
 <br />
