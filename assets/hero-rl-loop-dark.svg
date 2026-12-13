@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 196" width="880" height="196" role="img" aria-label="Lucas Jeong — Reinforcement Learning, Physical AI, On-Device AI, Robotics | Closed-Loop Embodied RL Architecture">
+  <defs>
+    <clipPath id="clipDark">
+      <rect x="0.5" y="0.5" width="879" height="195" rx="10"/>
+    </clipPath>
+    <linearGradient id="barDark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58A6FF"/>
+      <stop offset="55%" stop-color="#A371F7"/>
+      <stop offset="100%" stop-color="#2DD4BF"/>
+    </linearGradient>
+    <radialGradient id="glowTopDark" cx="72%" cy="22%" r="36%">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.14"/>
+      <stop offset="60%" stop-color="#A371F7" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowBotDark" cx="70%" cy="82%" r="36%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dotsDark" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.75" fill="#30363D" opacity="0.55"/>
+    </pattern>
+
+    <!-- Symmetric 4-Segment Embodied RL Closed Loop -->
+    <path id="pActionDark" d="M 804 40 L 836 40 Q 846 40 846 50 L 846 81 Q 846 91 836 91 L 810 91"/>
+    <path id="pCtrlDark"   d="M 804 105 L 836 105 Q 846 105 846 115 L 846 146 Q 846 156 836 156 L 810 156"/>
+    <path id="pSensDark"   d="M 584 156 L 552 156 Q 542 156 542 146 L 542 115 Q 542 105 552 105 L 578 105"/>
+    <path id="pObsDark"    d="M 584 91 L 552 91 Q 542 91 542 81 L 542 50 Q 542 40 552 40 L 578 40"/>
+    <path id="pOrbitDark"  d="M 784 30 A 10 10 0 1 1 783.99 30 Z"/>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    @keyframes dashFlow {
+      from { stroke-dashoffset: 16; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes pulseZ {
+      0%, 100% { opacity: 0.65; }
+      50% { opacity: 1; }
+    }
+    .flow {
+      stroke-dasharray: 3 5;
+      animation: dashFlow 1.6s linear infinite;
+    }
+    .pulse-z {
+      animation: pulseZ 2.6s ease-in-out infinite;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .flow, .pulse-z { animation: none; }
+    }
+  </style>
+
+  <g clip-path="url(#clipDark)">
+    <!-- Surfaces -->
+    <rect width="880" height="196" fill="#0D1117"/>
+    <rect x="508" y="0" width="372" height="196" fill="#161B22"/>
+    <rect x="508" y="0" width="372" height="196" fill="url(#dotsDark)"/>
+    <rect x="508" y="0" width="372" height="196" fill="url(#glowTopDark)"/>
+    <rect x="508" y="0" width="372" height="196" fill="url(#glowBotDark)"/>
+    <line x1="508" y1="0" x2="508" y2="196" stroke="#21262D" stroke-width="1"/>
+
+    <!-- Corner Registration Marks -->
+    <g stroke="#30363D" stroke-width="1" fill="none">
+      <path d="M 518 16 L 518 10 L 524 10"/>
+      <path d="M 864 10 L 870 10 L 870 16"/>
+      <path d="M 518 180 L 518 186 L 524 186"/>
+      <path d="M 864 186 L 870 186 L 870 180"/>
+    </g>
+
+    <!-- Left Editorial Identity -->
+    <g transform="translate(38, 0)">
+      <rect x="0" y="44" width="40" height="3" rx="1.5" fill="url(#barDark)"/>
+
+      <text x="0" y="90" class="sans" font-size="38" font-weight="700" fill="#F0F6FC" letter-spacing="-0.9">
+        Lucas Jeong
+      </text>
+
+      <text x="0" y="122" class="sans" font-size="14.2" font-weight="400" fill="#C9D1D9">
+        Reinforcement Learning  ·  Physical AI  ·  On-Device AI  ·  Robotics
+      </text>
+
+      <text x="0" y="149" class="sans" font-size="12.5" font-weight="400" fill="#8B949E">
+        BEng Computer Engineering  ·  The University of Hong Kong
+      </text>
+    </g>
+
+    <!-- Right Coherent 3-Layer Closed-Loop RL Architecture -->
+    <g>
+      <!-- Forward Control Channels (Right): a_t (RL -> Linux) & u_t (Linux -> MCU) -->
+      <use href="#pActionDark" fill="none" stroke="#58A6FF" stroke-width="1.35" stroke-opacity="0.3"/>
+      <use href="#pActionDark" fill="none" stroke="#58A6FF" stroke-width="1.35" class="flow"/>
+      <polygon points="812,87.8 812,94.2 805,91" fill="#58A6FF"/>
+
+      <use href="#pCtrlDark" fill="none" stroke="#58A6FF" stroke-width="1.35" stroke-opacity="0.3"/>
+      <use href="#pCtrlDark" fill="none" stroke="#58A6FF" stroke-width="1.35" class="flow"/>
+      <polygon points="812,152.8 812,159.2 805,156" fill="#58A6FF"/>
+
+      <!-- Feedback Channels (Left): y_t (MCU -> Linux) & o_t, r_t (Linux -> RL) -->
+      <use href="#pSensDark" fill="none" stroke="#2DD4BF" stroke-width="1.35" stroke-opacity="0.3"/>
+      <use href="#pSensDark" fill="none" stroke="#2DD4BF" stroke-width="1.35" class="flow"/>
+      <polygon points="576,101.8 576,108.2 583,105" fill="#2DD4BF"/>
+
+      <use href="#pObsDark" fill="none" stroke="#2DD4BF" stroke-width="1.35" stroke-opacity="0.3"/>
+      <use href="#pObsDark" fill="none" stroke="#2DD4BF" stroke-width="1.35" class="flow"/>
+      <polygon points="576,36.8 576,43.2 583,40" fill="#2DD4BF"/>
+
+      <!-- Synchronized Relay Signal Packets Around the Full Closed Loop -->
+      <circle r="2.7" fill="#58A6FF">
+        <animateMotion dur="2.8s" begin="0.0s" repeatCount="indefinite">
+          <mpath href="#pActionDark"/>
+        </animateMotion>
+      </circle>
+      <circle r="2.7" fill="#58A6FF">
+        <animateMotion dur="2.8s" begin="0.7s" repeatCount="indefinite">
+          <mpath href="#pCtrlDark"/>
+        </animateMotion>
+      </circle>
+      <circle r="2.7" fill="#2DD4BF">
+        <animateMotion dur="2.8s" begin="1.4s" repeatCount="indefinite">
+          <mpath href="#pSensDark"/>
+        </animateMotion>
+      </circle>
+      <circle r="2.7" fill="#2DD4BF">
+        <animateMotion dur="2.8s" begin="2.1s" repeatCount="indefinite">
+          <mpath href="#pObsDark"/>
+        </animateMotion>
+      </circle>
+
+      <!-- Signal Badges (Mathematically & Physically Coherent) -->
+      <rect x="832" y="56" width="28" height="19" rx="4.5" fill="#0D1117" stroke="#58A6FF" stroke-opacity="0.6" stroke-width="1"/>
+      <text x="846" y="69" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#79C0FF">aₜ</text>
+
+      <rect x="832" y="121" width="28" height="19" rx="4.5" fill="#0D1117" stroke="#58A6FF" stroke-opacity="0.6" stroke-width="1"/>
+      <text x="846" y="134" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#79C0FF">uₜ</text>
+
+      <rect x="528" y="121" width="28" height="19" rx="4.5" fill="#0D1117" stroke="#2DD4BF" stroke-opacity="0.6" stroke-width="1"/>
+      <text x="542" y="134" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#2DD4BF">yₜ</text>
+
+      <rect x="518" y="56" width="48" height="19" rx="4.5" fill="#0D1117" stroke="#2DD4BF" stroke-opacity="0.6" stroke-width="1"/>
+      <text x="542" y="69" text-anchor="middle" class="mono" font-size="10" font-weight="600" fill="#2DD4BF">oₜ, rₜ</text>
+
+      <!-- Layer 1: AI / Decision Layer (RL & World Models only) -->
+      <rect x="584" y="18" width="220" height="44" rx="7" fill="#0D1117" stroke="#58A6FF" stroke-opacity="0.65" stroke-width="1"/>
+      <text x="598" y="36" class="sans" font-size="12" font-weight="600" fill="#F0F6FC">RL &amp; World Models</text>
+      <text x="598" y="51.5" class="mono" font-size="9.8" fill="#A5B4FC">π(aₜ | hₜ, zₜ) · p(ẑ | z, a)</text>
+
+      <!-- Latent Imagination Orbit inside World Model -->
+      <circle cx="784" cy="40" r="10" fill="none" stroke="#A371F7" stroke-opacity="0.5" stroke-width="1.1" stroke-dasharray="2.5 2"/>
+      <text x="784" y="43.5" text-anchor="middle" class="mono pulse-z" font-size="10" font-weight="600" fill="#D2A8FF">ẑ</text>
+      <circle r="2.2" fill="#D2A8FF">
+        <animateMotion dur="2.8s" repeatCount="indefinite">
+          <mpath href="#pOrbitDark"/>
+        </animateMotion>
+      </circle>
+
+      <!-- Layer 2: OS / Systems Layer (Embedded Linux, BSP, Drivers, ROS 2 only) -->
+      <rect x="584" y="78" width="220" height="40" rx="7" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
+      <text x="694" y="95" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#E6EDF3">Embedded Linux &amp; ROS 2</text>
+      <text x="694" y="109.5" text-anchor="middle" class="mono" font-size="9.6" fill="#8B949E">Linux BSP · Drivers · Middleware</text>
+
+      <!-- Layer 3: Hardware / Physical Layer (MCUs, Sensors & Actuators only) -->
+      <rect x="584" y="134" width="220" height="44" rx="7" fill="#0D1117" stroke="#2DD4BF" stroke-opacity="0.5" stroke-width="1"/>
+      <text x="694" y="152" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#F0F6FC">MCU &amp; Physical Edge</text>
+      <text x="694" y="167" text-anchor="middle" class="mono" font-size="9.6" fill="#8B949E">STM32 · ESP32 · Sensors · Actuators</text>
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="879" height="195" rx="10" fill="none" stroke="#30363D" stroke-width="1"/>
+</svg>
