@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-final-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-final-light.svg" />
-  <img alt="Lucas Jeong — Reinforcement Learning, Physical AI, On-Device AI, Robotics" src="./assets/hero-final-dark.svg" width="880" height="180" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-mbrl-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-mbrl-light.svg" />
+  <img alt="Lucas Jeong — Reinforcement Learning, Physical AI, On-Device AI, Robotics" src="./assets/hero-mbrl-dark.svg" width="880" height="192" />
 </picture>
 
 <br />
@@ -53,10 +53,11 @@ Year 3 Computer Engineering undergraduate at **HKU** *(on leave of absence)*. I 
 
 ## Technical Stack
 
-- **AI & Reinforcement Learning:** PyTorch · TensorFlow / Keras · Deep RL (DQN, n-Step TD) · YOLOv8 · OpenCV
 - **Languages:** Python · C · C++ *(Intermediate)* · Bash / Shell
-- **Hardware & Boards:** NVIDIA Jetson Orin Nano · Raspberry Pi 4 · STM32 Nucleo · ESP32 · Arduino UNO
-- **Linux & Systems:** Ubuntu Linux · Linux BSP · Linux Device Drivers · CMake / Make · TCP/IP Sockets
+- **RL & AI Methods:** World Models (STORM, TD-MPC2) · Model-Free RL (DQN, n-Step TD, PPO) · Imitation Learning · Computer Vision
+- **ML Frameworks & Inference:** PyTorch · TensorFlow / Keras · ONNX / TensorRT · Gymnasium · OpenCV · YOLO
+- **Robotics & Embedded Linux:** ROS 2 Jazzy · Gazebo Harmonic · Ubuntu Linux · Linux BSP · Linux Device Drivers · CMake / Make
+- **Hardware Platforms:** NVIDIA Jetson Orin Nano · Raspberry Pi 4 · STM32 Nucleo · ESP32 · Arduino UNO
 
 <br />
 
