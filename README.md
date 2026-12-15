@@ -55,7 +55,7 @@ Modular **n-step Temporal-Difference DQN (n = 3)** trained on historical LRC/USD
 
 - **Languages:** Python · C · C++ · Bash / Shell
 - **ML & Vision Frameworks:** PyTorch · TensorFlow / Keras · ONNX Runtime · Scikit-learn · OpenCV · Ultralytics (YOLOv8)
-- **Robotics, Sim & Linux:** ROS 2 Jazzy · Gazebo Harmonic · Gymnasium · Ubuntu Linux · Linux BSP · Device Drivers · CMake / Make
+- **Robotics, Sim & Linux:** ROS 2 Jazzy · Gazebo Harmonic · Gymnasium · Ubuntu · Linux BSP · Device Drivers · CMake
 - **Hardware Platforms:** NVIDIA Jetson Orin Nano · Raspberry Pi 4 · STM32 Nucleo · ESP32 · Arduino UNO
 
 <br />
