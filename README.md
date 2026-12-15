@@ -6,7 +6,7 @@
 
 <br />
 
-Year 3 Computer Engineering undergraduate at **HKU** *(on leave of absence)*. I focus on **Reinforcement Learning, Physical AI, and On-Device AI**—building world models, RL policies, and vision pipelines deployed across **embedded Linux (BSP, drivers) and edge hardware**.
+Year 3 Computer Engineering undergraduate at **HKU** *(on leave of absence)*. I focus on **Reinforcement Learning, Physical AI, and On-Device AI**—building world models, RL policies, and vision pipelines, with hands-on experience in **embedded Linux (BSP, device drivers) and edge hardware**.
 
 ## Featured Projects
 
@@ -15,10 +15,10 @@ Year 3 Computer Engineering undergraduate at **HKU** *(on leave of absence)*. I 
 
 Emotion-expressive care robot powered by **learned latent dynamics** rather than static scripts—autonomously reasoning over human familiarity, spatial context, and acoustic hazards.
 
-- **World Model & Policy:** Implemented a **STORM** causal transformer world model (32×32 discrete latents, H = 15 imagination actor-critic, real-time KL surprise) paired with **TD-MPC2 + Safe-MPPI** continuous control over a 52D POMDP state and 11D hybrid action space.
-- **Safe Sim-to-Real:** Built a deterministic **5-tier SafetyShield**, shared-contract 2D / Gazebo Harmonic environments, and static **ONNX / TensorRT** deployment bridged to ROS 2 Jazzy ([rl_training/](https://github.com/Lucas-SJeong/rl-world-model-care-robot/tree/feat/care_rl-world-model/rl_training)).
+- **World Model & Policy:** Implemented a **STORM** causal transformer world model (32×32 discrete latents, H = 15 imagination actor-critic, real-time KL surprise) alongside a **TD-MPC2 / Safe-MPPI** continuous-control module over a 52D POMDP state and 11D hybrid action space.
+- **Safe Sim-to-Real:** Built a deterministic **5-tier SafetyShield**, shared-contract 2D / Gazebo Harmonic environments, static **ONNX / ONNX Runtime** export, and a ROS 2 Jazzy policy bridge ([rl_training/](https://github.com/Lucas-SJeong/rl-world-model-care-robot/tree/feat/care_rl-world-model/rl_training)).
 
-<sub><b>Stack:</b> PyTorch · STORM · TD-MPC2 · Safe-MPPI · ONNX / TensorRT · ROS 2 Jazzy · Gazebo Harmonic<br /><b>Hardware:</b> NVIDIA Jetson Orin Nano · TurtleBot3 Waffle Pi · STM32 Nucleo-F411RE · ESP32-S3 · RealSense D435</sub>
+<sub><b>Stack:</b> PyTorch · STORM · TD-MPC2 · Safe-MPPI · ONNX / ONNX Runtime · ROS 2 Jazzy · Gazebo Harmonic<br /><b>Target Platform:</b> NVIDIA Jetson Orin Nano · TurtleBot3 Waffle Pi · STM32 Nucleo-F411RE · ESP32-S3 · RealSense D435</sub>
 
 <br />
 
@@ -38,24 +38,24 @@ Modular **n-step Temporal-Difference DQN (n = 3)** trained on historical LRC/USD
 
 - **[edge-ai-smart-factory](https://github.com/Lucas-SJeong/edge-ai-smart-factory)** · Physical AI & Edge CV · <sub>YOLOv8 · C · Jetson Nano · Raspberry Pi 4 · STM32</sub>
 - **[dl-cnn-lstm-attention-stock](https://github.com/Lucas-SJeong/dl-cnn-lstm-attention-stock)** · Deep Learning Time Series · <sub>Conv1D · LSTM · Attention · TensorFlow</sub>
-- **[stm32-smart-parking-system](https://github.com/Lucas-SJeong/stm32-smart-parking-system)** · Embedded Multi-MCU · <sub>3× STM32F411RE · C · STM32 HAL · UART · DMA</sub>
-- **[fullstack-onoff-platform](https://github.com/Lucas-SJeong/fullstack-onoff-platform)** · Full-Stack Social & Career App · <sub>React · TypeScript · Node.js · WebSocket · PostgreSQL · Capacitor</sub>
+- **[stm32-smart-parking-system](https://github.com/Lucas-SJeong/stm32-smart-parking-system)** · Embedded Multi-MCU · <sub>3× STM32F411RE · C · STM32 HAL · HC-SR04 · UART</sub>
+- **[fullstack-onoff-platform](https://github.com/Lucas-SJeong/fullstack-onoff-platform)** · Full-Stack Social & Career App · <sub>React · TypeScript · Node.js · Express · WebSocket · PostgreSQL</sub>
 
 <br />
 
 ## Study Notes & Practice
 
-- **[study-deep-rl](https://github.com/Lucas-SJeong/study-deep-rl)** — UC Berkeley CS 285 Deep Reinforcement Learning notes & practice · <sub>PyTorch · Python · Gymnasium</sub>
+- **[study-deep-rl](https://github.com/Lucas-SJeong/study-deep-rl)** — UC Berkeley CS 285 Deep Reinforcement Learning study notes *(in progress)* · <sub>PyTorch · Python</sub>
 - **[study-ml-dl-notes](https://github.com/Lucas-SJeong/study-ml-dl-notes)** — *Dive into Deep Learning (D2L)* chapter notes & notebooks · <sub>Python · Jupyter · TensorFlow</sub>
-- **[study-leetcode-algorithms](https://github.com/Lucas-SJeong/study-leetcode-algorithms)** — Topic-indexed LeetCode algorithm & data structure solutions · <sub>Python · C++</sub>
+- **[study-leetcode-algorithms](https://github.com/Lucas-SJeong/study-leetcode-algorithms)** — Topic-indexed LeetCode algorithm & data structure solutions · <sub>Python</sub>
 
 <br />
 
 ## Technical Stack
 
-- **Languages:** Python · C · C++ *(Intermediate)* · Bash / Shell
-- **ML Frameworks & Inference:** PyTorch · TensorFlow / Keras · ONNX / TensorRT · Gymnasium · OpenCV · YOLO
-- **Robotics & Linux:** ROS 2 Jazzy · Gazebo Harmonic · Ubuntu Linux · Linux BSP · Device Drivers · CMake / Make
+- **Languages:** Python · C · C++ · Bash / Shell
+- **ML & Vision Frameworks:** PyTorch · TensorFlow / Keras · ONNX Runtime · Scikit-learn · OpenCV · Ultralytics (YOLOv8)
+- **Robotics, Sim & Linux:** ROS 2 Jazzy · Gazebo Harmonic · Gymnasium · Ubuntu Linux · Linux BSP · Device Drivers · CMake / Make
 - **Hardware Platforms:** NVIDIA Jetson Orin Nano · Raspberry Pi 4 · STM32 Nucleo · ESP32 · Arduino UNO
 
 <br />
