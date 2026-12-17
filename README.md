@@ -13,12 +13,12 @@ Year 3 Computer Engineering undergraduate at **HKU** *(on leave of absence)*. I 
 ### [Mobi — World Model & RL Embodied Care Robot](https://github.com/Lucas-SJeong/rl-world-model-care-robot)
 > <samp>Reinforcement Learning · World Models · Physical AI</samp> &nbsp;·&nbsp; <b>World Model &amp; RL Lead</b>
 
-Emotion-expressive care robot powered by **learned latent dynamics** rather than static scripts—autonomously reasoning over human familiarity, spatial context, and acoustic hazards.
+Emotion-expressive care robot powered by **learned latent dynamics** rather than static scripts—autonomously reasoning over human familiarity, spatial context, VLM semantics, and acoustic hazards.
 
-- **World Model & Policy:** Implemented a **STORM** causal transformer world model (32×32 discrete latents, H = 15 imagination actor-critic, real-time KL surprise) alongside a **TD-MPC2 / Safe-MPPI** continuous-control module over a 52D POMDP state and 11D hybrid action space.
-- **Safe Sim-to-Real:** Built a deterministic **5-tier SafetyShield**, shared-contract 2D / Gazebo Harmonic environments, static **ONNX / ONNX Runtime** export, and a ROS 2 Jazzy policy bridge ([rl_training/](https://github.com/Lucas-SJeong/rl-world-model-care-robot/tree/feat/care_rl-world-model/rl_training)).
+- **Hierarchical World Model & RL:** Built a jointly co-trained **STORM v2 × TD-MPC2** stack (`HybridStormTDMPC2`) over a **60D POMDP** state (52D core + 8D Gemma VLM v2 semantic/outfit channels, lossless `52D → 60D` checkpoint upgrade) and 11D hybrid action space—combining a DreamerV3-stabilized causal transformer (32×32 discrete latents, FP32 two-hot `symlog` heads, left-aligned zero-padding mask, full-context parallel imagination with EMA 5–95% return scaling, V-trace off-policy replay grounding, and real-time KL surprise) with intent-conditioned **TD-MPC2 / Safe-MPPI** (SimNorm dynamics, causal next-state `s_{t+1}` safety cost head, EMA Q-scale, multi-window updates) and a **DIAYN-regularized 6-DOF expressive motion actor** (9 continuous organic emotions, `K = 4` styles).
+- **Safe Sim-to-Real & Edge Bridge:** Built a deterministic **SafetyShield** (pure-RL default enforcing hard physical limits: tilt `>= 21°`, LiDAR `< 0.38 m`, STS3215 CAD clamps), shared-contract 2D / Gazebo Harmonic environments, `uint8` depth replay buffer, composite 8-persona evaluation, decoder-free static **ONNX Runtime** export for STORM, and a ROS 2 Jazzy policy bridge with Shadow Mode and RLPD logging ([rl_training/](https://github.com/Lucas-SJeong/rl-world-model-care-robot/tree/feat/care_rl-world-model/rl_training)).
 
-<sub><b>Stack:</b> PyTorch · STORM · TD-MPC2 · Safe-MPPI · ONNX / ONNX Runtime · ROS 2 Jazzy · Gazebo Harmonic<br /><b>Target Platform:</b> NVIDIA Jetson Orin Nano · TurtleBot3 Waffle Pi · STM32 Nucleo-F411RE · ESP32-S3 · RealSense D435</sub>
+<sub><b>Stack:</b> PyTorch · STORM v2 · TD-MPC2 · Safe-MPPI · ONNX / ONNX Runtime · ROS 2 Jazzy · Gazebo Harmonic<br /><b>Target Platform:</b> NVIDIA Jetson Orin Nano · TurtleBot3 Waffle Pi · STM32 Nucleo-F411RE · ESP32-S3 · RealSense D435</sub>
 
 <br />
 
