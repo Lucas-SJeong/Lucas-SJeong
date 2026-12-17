@@ -22,15 +22,15 @@ Emotion-expressive care robot powered by **learned latent dynamics** rather than
 
 <br />
 
-### [n-Step Deep Q-Network (TDQN) for Algorithmic Trading](https://github.com/Lucas-SJeong/rl-dqn-crypto-trading)
+### [n-Step Double Dueling DQN (TDQN) for Algorithmic Trading](https://github.com/Lucas-SJeong/rl-dqn-crypto-trading)
 > <samp>Reinforcement Learning · Value-Based RL · Quantitative Finance</samp>
 
-Modular **n-step Temporal-Difference DQN (n = 3)** trained on historical LRC/USDT bars and evaluated out-of-sample on BTC/USDT over a 12D market-and-inventory MDP with sparse realized log-return rewards.
+Off-policy **n-step Double Dueling DQN (n = 3)** in PyTorch, extending my [2022 IB Extended Essay](https://github.com/Lucas-SJeong/rl-dqn-crypto-trading/blob/main/Seungheon_Jeong_EE_Final.docx), over 6 Binance pairs (1d / 4h, 2017–2026) and a 16D causal MDP with fee-adjusted raw-price rewards.
 
-- **RL Architecture:** Combines episodic target network sync, uniform experience replay, **inventory-masked ε-greedy** exploration, and **Softmax confidence gating** at execution to filter noisy trading signals.
-- **Empirical Ablation Study:** Systematic 4-axis sensitivity sweeps across **learning rate (α), replay batch size, Softmax threshold, and epsilon decay** with isolated checkpoints and ablation plots.
+- **RL Architecture:** Combines a vectorized multi-asset environment, off-policy n-step experience replay, Polyak target updates, **inventory-masked ε-greedy** exploration, and **masked Softmax confidence gating** over a LayerNorm Dueling Q-network.
+- **Empirical Evaluation:** 298-run multi-seed study spanning held-out chronological & cross-asset (BTC/USDT) splits, 4-year walk-forward CV, and multi-seed ablations—benchmarked against Buy & Hold, momentum, and turnover-matched random policies with bootstrap 95% CIs and significance tests.
 
-<sub><b>Stack:</b> Python · TensorFlow / Keras · Scikit-learn · TA-Lib · CCXT · Matplotlib</sub>
+<sub><b>Stack:</b> Python · PyTorch · NumPy · SciPy · TA-Lib · CCXT · Matplotlib</sub>
 
 <br />
 
